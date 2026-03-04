@@ -30,6 +30,6 @@ for i in range(11):
         print("far")
     if tries_left == 0:
         print(
-            "[bold red]YOU FAIL AND ARE A NIGGABOY[/bold red] \n the correct number was")
+            "[bold red]YOU FAIL [/bold red] \n the correct number was")
         print("the correct number was", num)
         break
