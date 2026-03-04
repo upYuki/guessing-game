@@ -11,7 +11,7 @@ print("number guessing game")
 for i in range(11):
     guess = input("input a number between 1 and 100: ")
     if not guess.isdigit():
-        print("[bold red]input an actual number dumbass[/bold red]\n")
+        print("[bold red]input an actual number [/bold red]\n")
         continue
     distance = (abs(num-int(guess)))
     tries_left = 10-i
